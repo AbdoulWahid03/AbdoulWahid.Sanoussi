@@ -6,7 +6,7 @@
 
 Diplômé d’un Mastère en Finance d’entreprise, je développe un portfolio de projets concrets autour de l’analyse des états financiers, de la modélisation financière, de la valorisation d’entreprises et de la visualisation de données.
 
-Mon parcours m’a permis de découvrir plusieurs environnements : la banque, notamment à travers une expérience en **Asset Liability Management (ALM) chez BPCE**, ainsi que la distribution et le contrôle de gestion. Aujourd’hui, je souhaite approfondir mes compétences techniques et analytiques pour répondre à des problématiques financières réelles.
+Mon parcours m’a permis de découvrir plusieurs environnements : la banque, notamment à travers une expérience en **Asset Liability Management (ALM) chez BPCE**, ainsi qu'en suivi-évaluation de projet. Aujourd’hui, je souhaite approfondir mes compétences techniques et analytiques pour répondre à des problématiques financières réelles.
 
 Mon objectif : **allier expertise financière, outils data et esprit de conseil** pour aider les entreprises à mieux comprendre leurs performances et à prendre des décisions éclairées.
 
