@@ -42,7 +42,7 @@ Je construis progressivement des études de cas inspirées de problématiques re
 
 **Livrables envisagés :** modèle Excel dynamique, hypothèses documentées et analyse des scénarios.
 
-🔗 [Consulter le projet]([https://github.com/AbdoulWahid03/AbdoulWahid.Sanoussi.git)
+🔗 [Consulter le projet](Analyse CARREFOUR.pdf)
 
 ### 📈 3. Valorisation d’entreprise
 
